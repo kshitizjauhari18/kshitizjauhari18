@@ -26,6 +26,7 @@ Check out my repositories for coding practice, web development projects, and oth
 - **LinkedIn:** https://www.linkedin.com/in/kshitizjauhari/
 - **LeetCode:** https://leetcode.com/u/kshitiz18max/
 - **Email:** kshitizjauhari@gmail.com
+- **Portfolio:**kshitizjauhari.vercel.app
 
 ---
 
